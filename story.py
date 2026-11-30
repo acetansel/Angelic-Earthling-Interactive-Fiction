@@ -10,12 +10,13 @@ def determining(key):
 			shift += 2 ** (index - 1)
 	return minimum + shift
 def rightPrinting(block):
-	scroll = block.split("*n*")
-	print()
-	for line in scroll[:-2]:
-		print(line, end="")
-		input()
-	print()
+	if "*n*" in block:
+		scroll = block.split("*n*")
+		print()
+		for line in scroll[:-2]:
+			print(line, end="")
+			input()
+		print()
 	print(scroll[-1], end="  ")
 def yes_no():
 	answer = input().upper().strip()
