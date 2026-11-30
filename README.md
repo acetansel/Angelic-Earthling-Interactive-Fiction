@@ -8,21 +8,21 @@ But you don't need to be an esoteric nerd to run the interactive fiction. You wi
 
 ## Execution and Data
 
-To run the fiction, you only need to [download and run the story.py program here](https://drive.google.com/file/d/19Nqaq221xeERbFsyL_C1osPN17Ps5vYb/view)
+To run the fiction, run the story.py program [after downloading it here](https://drive.google.com/file/d/19Nqaq221xeERbFsyL_C1osPN17Ps5vYb/view)
 
 Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py".
 
 _This is recommended because it more readily contains the up-to-date version_
 
-Should the system not be able to run the Python:
+To make your Windows PC run Python:
 
 * Shortcut Windows Key + R to open Windows Run
-* Open "powershell" on Windows Run
+* Type and enter "powershell"
 * Enter "python" on the console
 * Download the popped up Python manager from the Microsoft Store
 * Return to the file and run as normal
 
-The Python executable is data independent i.e. no other file is needed to run the interaction.
+Note: "story.py" execution is independent of the other files in the repository.
 
 The interaction uses binary coordinates and story arcs to locate what story and where in it we are throughout the entire operation. Starting from the introductory passages, every 0 is an answered no and every 1 is an answered yes. This means one can use the coordinates to locate specific storylines for whatever purpose such as the canonical timeline as decided by the creator.
 
