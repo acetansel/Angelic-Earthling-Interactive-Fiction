@@ -10,7 +10,9 @@ But you don't need to be an esoteric nerd to run the interactive fiction. You wi
 
 To run the fiction, you only need to [download and run the story.py program here](https://drive.google.com/file/d/19Nqaq221xeERbFsyL_C1osPN17Ps5vYb/view)
 
-Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py" (this is recommended because it is more likely to give you the up-to-date version)
+Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py".
+
+_This is recommended because it more readily contains the up-to-date version_
 
 Should the system not be able to run the Python:
 
