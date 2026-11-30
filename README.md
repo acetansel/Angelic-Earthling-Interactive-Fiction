@@ -6,21 +6,11 @@ And which other better please to give it a public and online face than a nerdy a
 
 But you don't need to be an esoteric nerd to run the interactive fiction. You will be given the passage which introduces the story after which there will be an onslaught of yes-and-no questions to dive into a large world of possibilities.
 
-Many of the branches will converge into the same storyline later down the road because there is always more than one way to achieve a certain outcome. However, there *will* be divergents which remain distinct from other alternatives throughout the entire story.
-
-The interaction is not going to let you know when such consequential crossroads has been reached; discern for yourselves when and where they are.
-
-The interaction uses binary coordinates to locate what story and where in it we are throughout the entire operation. Starting from the introductory passage, every 0 is an answered no and every 1 is an answered yes. Therefore, binary codes can be used to find specific storylines of interest like those major divergents or the canonical timeline.
-
-10110101
-
-[As of writing this readme, this is the only story course available]
-
 ## Execution and Data
 
 To run the fiction, you only need to [download and run the story.py program here](https://drive.google.com/file/d/19Nqaq221xeERbFsyL_C1osPN17Ps5vYb/view)
 
-Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py"
+Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py" (this is recommended because it is more likely to give you the up-to-date version)
 
 Should the system not be able to run the Python:
 
@@ -32,9 +22,11 @@ Should the system not be able to run the Python:
 
 The Python executable is data independent i.e. no other file is needed to run the interaction.
 
+The interaction uses binary coordinates and story arcs to locate what story and where in it we are throughout the entire operation. Starting from the introductory passages, every 0 is an answered no and every 1 is an answered yes. This means one can use the coordinates to locate specific storylines for whatever purpose such as the canonical timeline as decided by the creator.
+
 ## In-Universe
 
-The interactive fiction is going to jump right into the story. If you want a large synopsis of what is going on and what kind of stories to expect down the line, proceed...
+The interactive fiction is going to jump right into the story. If you want a large synopsis of what is going on and what kind of stories to expect down the line, here are the synopses of some eight sagas.
 
 # *Angelic Earthling*
 
@@ -71,4 +63,3 @@ The Idemilians soar high with their barbaric spirit which is soon under threat t
 ## *Saga of Winging*
 
 Slave morality let the world dive into chaos by weakening first the Idemilians, letting them become ravaged by foreigners and ruled by weak tyrants, while the castles of the world are brought forth once again which continue to be a soft oppression in place of the liberating barbaric spirit. The only hope is the restoration of that winged bastion...*of angels*.
-
