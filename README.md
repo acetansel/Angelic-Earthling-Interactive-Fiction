@@ -8,7 +8,7 @@ But you don't need to be an esoteric nerd to run the interactive fiction. You wi
 
 ## Execution and Data
 
-To run the fiction, run the story.py program [after downloading it here](https://drive.google.com/file/d/19Nqaq221xeERbFsyL_C1osPN17Ps5vYb/view)
+To run the fiction, run the story.py program [after downloading it here](https://1drv.ms/u/c/12864176a122b19c/IQDWBQt8fqyPRpI0icAGuik3AQq-JnIbGheyYzGydDtccqk?e=alF2pf)
 
 Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py".
 
