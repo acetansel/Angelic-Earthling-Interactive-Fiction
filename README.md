@@ -10,10 +10,6 @@ But you don't need to be an esoteric nerd to run the interactive fiction. You wi
 
 To run the fiction, run the story.py program [after downloading it here](https://1drv.ms/u/c/12864176a122b19c/IQDWBQt8fqyPRpI0icAGuik3AQq-JnIbGheyYzGydDtccqk?e=alF2pf)
 
-Alternatively, you can click on the green "code" button on the top right corner of the repository window to download the zip file and extract the items to run "story.py".
-
-_This is recommended because it more readily contains the up-to-date version_
-
 To make your Windows PC run Python:
 
 * Shortcut Windows Key + R to open Windows Run
