@@ -10,6 +10,6 @@ def determining(key):
 			shift += 2 ** (index - 1)
 	return minimum + shift
 def main():
-		print(determining(input()))
+		print(determining(input().strip(",").strip()))
 while True:
 	main()
