@@ -21,7 +21,7 @@ def inputString(options, error):
 def inputFile(error):
 	while True:
 		try:
-			file = open(input(), "r", encoding = "utf-8")
+			file = open(input(), "r", encoding = "utf-8").readlines()
 			return file
 		except FileNotFoundError:
 			print(error,end=" ")
