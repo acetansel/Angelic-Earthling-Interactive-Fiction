@@ -49,10 +49,20 @@ def novel_of(arc):
 			else:
 				if len(coordinates) > 0:
 					coordinates.pop()
+			if coordinates == "01":
+				coordinates = "000011"
+			if coordinates == "001":
+				coordinates == "000010"
+			if coordinates == "0001":
+				coordinates == "00001"
+			if coordinates == "100":
+				coordinates == "1100"
+			if coordinates == "101":
+				coordinates == "1101"
 	return None
 def main():
 	input("Any word that begins with Y is a Yes; any word that begins with N is a No; returning nothing pushes you back; returning any other word does random selection.\nThe printing will interlude between every line; return to proceed each time.\nAnd if this code repeats during the fiction run; you just transitioned from one story arc to the next.")
-	novel_of(pacific_saga_first_testament)
+	novel_of()
 	input("The following saga in question is yet to be produced.\nReturn to restart the previous saga. ")
 while True:
 	main()
