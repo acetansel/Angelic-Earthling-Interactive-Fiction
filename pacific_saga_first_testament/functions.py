@@ -1,5 +1,6 @@
 def toContinue():
 	input("Return to continue...")
+	print()
 def lineout():
 	print("-" * 50)
 def toLoop():
